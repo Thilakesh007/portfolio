@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — THILAKESH S</title>
+<meta name="description" content="Get in touch with THILAKESH S." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">THILAKESH<span class="dot">.</span>S</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html"><span class="num">01</span>Home</a></li>
+      <li><a href="projects.html"><span class="num">02</span>Projects</a></li>
+      <li><a href="experience.html"><span class="num">03</span>Experience</a></li>
+      <li><a href="contact.html" class="active"><span class="num">04</span>Contact</a></li>
+      <li><button id="theme-toggle" class="theme-toggle-btn">🌓 Theme</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="eyebrow">// POST /contact</div>
+    <h1>Let's talk</h1>
+    <p>Open to Software Developer, Software Engineer, and Data Analyst roles — and happy to relocate. Reach out below.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div id="success-message">Thanks for reaching out! Your message has been prepared for sending.</div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Full-time opportunity" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message →</button>
+        </form>
+      </div>
+
+      <div>
+        <ul class="contact-list">
+          <li>
+            <span class="k">Email</span>
+            <a class="v" href="mailto:thilakeshs007@gmail.com">thilakeshs007@gmail.com</a>
+          </li>
+          <li>
+            <span class="k">Phone</span>
+            <a class="v" href="tel:+919342902263">+91 93429 02263</a>
+          </li>
+          <li>
+            <span class="k">Location</span>
+            <span class="v">Madurai, Tamil Nadu, India</span>
+          </li>
+          <li>
+            <span class="k">GitHub</span>
+            <a class="v" href="https://github.com/Thilakesh007" target="_blank" rel="noopener">github.com/Thilakesh007</a>
+          </li>
+          <li>
+            <span class="k">LinkedIn</span>
+            <a class="v" href="https://www.linkedin.com/in/thilakesh007" target="_blank" rel="noopener">linkedin.com/in/thilakesh007</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 THILAKESH S. Built from scratch.</p>
+    <div class="foot-links">
+      <a href="https://github.com/Thilakesh007" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/thilakesh007" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<div class="statusbar">
+  <div class="statusbar-inner">
+    <div class="statusbar-left">
+      <span><span class="pulse-dot"></span> Available for opportunities</span>
+      <span class="sep">|</span>
+      <span>Madurai, IN</span>
+      <span class="sep">|</span>
+      <span data-clock>--:-- IST</span>
+    </div>
+    <div class="statusbar-right">
+      <a href="mailto:thilakeshs007@gmail.com">thilakeshs007@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="tel:+919342902263">+91 9342902263</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
