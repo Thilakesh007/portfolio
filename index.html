@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THILAKESH S — Full Stack Developer</title>
+  <meta name="description"
+    content="THILAKESH S — Full stack developer and AI & Data Science student building end-to-end, data-driven products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">THILAKESH<span class="dot">.</span>S</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active"><span class="num">01</span>Home</a></li>
+        <li><a href="projects.html"><span class="num">02</span>Projects</a></li>
+        <li><a href="experience.html"><span class="num">03</span>Experience</a></li>
+        <li><a href="contact.html"><span class="num">04</span>Contact</a></li>
+        <li><button id="theme-toggle" class="theme-toggle-btn">🌓 Theme</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Thilakesh S</div>
+        <h1>Full-stack developer building <span class="accent">intelligent, data-driven</span> products.</h1>
+        <p class="hero-subtitle">I build end-to-end software solutions, combining AI/ML, NLP, and full-stack
+          development to create practical and scalable applications. Passionate about problem-solving, software
+          engineering, and developing innovative solutions that address real-world challenges.</p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View projects</a>
+          <a href="Thilakesh_S_%20RESUME.pdf" class="btn btn-ghost" download="Thilakesh_Resume.pdf">Download résumé</a>
+          <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <div class="meta-label">Status</div>
+          <div class="meta-value">Fresher · open to relocation</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Base</div>
+          <div class="meta-value">Madurai, Tamil Nadu</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Focus</div>
+          <div class="meta-value">Full-Stack + AI/ML</div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section-tight">
+    <div class="container">
+      <div class="eyebrow">About Me</div>
+      <h2>Bridging Data & Development</h2>
+      <p class="section-lede" style="margin-bottom: 24px;">I'm a final-year B.Tech student in Artificial Intelligence
+        and Data Science at NPR College of Engineering and Technology, passionate about building robust web applications
+        powered by machine learning and AI.</p>
+      <p style="max-width: 700px;">From my current role as a Full-Stack Web Development Intern at Elevance to my past
+        work at Corizo Edutech, I focus on creating highly functional, data-driven systems. I enjoy solving complex
+        backend problems just as much as I love crafting intuitive frontend experiences.</p>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="eyebrow">// featured work</div>
+      <h2>Selected projects</h2>
+      <p class="section-lede">A mix of full-stack platforms and applied ML/NLP systems — see the full list on the
+        Projects page.</p>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">RAG</span><span
+              class="tag">ChromaDB</span>
+          </div>
+          <h3>CodeMind AI — Codebase Assistant</h3>
+          <p>An AI-powered assistant that analyzes repositories and answers developer questions using
+            Retrieval-Augmented Generation.</p>
+          <ul>
+            <li>Source parsing, chunking, and embeddings via Sentence Transformers</li>
+            <li>Semantic search over codebases with ChromaDB</li>
+            <li>FastAPI endpoints for upload, indexing, and explanation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">Data Analytics</span>
+          </div>
+          <h3>Student Engagement Analytics</h3>
+          <p>A system to analyze and track student engagement patterns in online learning platforms using machine learning.</p>
+          <ul>
+            <li>Data visualization dashboards for actionable insights</li>
+            <li>ML models predicting performance and flagging at-risk students</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">Deep Learning</span>
+          </div>
+          <h3>AI Citizen Signal Engine</h3>
+          <p>An AI-powered system to process and classify citizen feedback signals for civic platforms.</p>
+          <ul>
+            <li>NLP pipeline extracting insights from unstructured text</li>
+            <li>API integrations connecting the engine to existing civic platforms</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight"
+    style="border-top:1px solid var(--border-soft); border-bottom:1px solid var(--border-soft);">
+    <div class="container">
+      <div class="eyebrow">// stack</div>
+      <h2>Skills &amp; tools</h2>
+      <p class="section-lede">The languages, frameworks, and tools I build with day to day.</p>
+
+      <div class="skill-groups">
+        <div class="skill-group">
+          <div class="label">Languages</div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="label">Web</div>
+          <div class="chips">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React.js</span><span
+              class="chip">Node.js</span><span class="chip">Express.js</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="label">AI / Data Science</div>
+          <div class="chips">
+            <span class="chip">Machine Learning</span><span class="chip">NLP</span><span class="chip">LLM</span><span
+              class="chip">RAG</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="label">Data &amp; Tooling</div>
+          <div class="chips">
+            <span class="chip">MongoDB</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span
+              class="chip">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="eyebrow">// currently</div>
+      <h2>Interning across the stack</h2>
+      <p class="section-lede">Three internships, one thread — building real products end to end.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Full Stack Web Development Intern</h3>
+          <p>Elevance Skills Technology Private Limited, Krishnagiri — May–Jul 2026</p>
+          <a href="experience.html" class="card-link">See full experience →</a>
+        </div>
+        <div class="card">
+          <h3>Data Science &amp; UI/UX Internships</h3>
+          <p>Corizo Edutech (Data Science) and Nxtlogic Software Solutions (UI/UX) — earlier in 2025–2026</p>
+          <a href="experience.html" class="card-link">See full experience →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 THILAKESH S. Built from scratch.</p>
+      <div class="foot-links">
+        <a href="https://github.com/Thilakesh007" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/thilakesh007" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="statusbar">
+    <div class="statusbar-inner">
+      <div class="statusbar-left">
+        <span><span class="pulse-dot"></span> Available for opportunities</span>
+        <span class="sep">|</span>
+        <span>Madurai, IN</span>
+        <span class="sep">|</span>
+        <span data-clock>--:-- IST</span>
+      </div>
+      <div class="statusbar-right">
+        <a href="mailto:thilakeshs007@gmail.com">thilakeshs007@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="tel:+919342902263">+91 9342902263</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — THILAKESH S</title>
+<meta name="description" content="Full-stack and AI/ML projects by THILAKESH S." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">THILAKESH<span class="dot">.</span>S</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html"><span class="num">01</span>Home</a></li>
+      <li><a href="projects.html" class="active"><span class="num">02</span>Projects</a></li>
+      <li><a href="experience.html"><span class="num">03</span>Experience</a></li>
+      <li><a href="contact.html"><span class="num">04</span>Contact</a></li>
+      <li><button id="theme-toggle" class="theme-toggle-btn">🌓 Theme</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="eyebrow">// ls ./projects</div>
+    <h1>Things I've built</h1>
+    <p>Full-stack platforms, applied ML systems, and NLP tools — spanning coursework, personal builds, and internship work.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="bento-grid">
+
+      <!-- Featured / Large Bento Box -->
+      <div class="bento-card bento-large">
+        <div class="bento-content">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">NLP</span><span class="tag">RAG</span><span class="tag">ChromaDB</span>
+          </div>
+          <h2>CodeMind AI</h2>
+          <h3 class="bento-subtitle">Intelligent Codebase Assistant</h3>
+          <p>An AI-powered assistant that analyzes repositories and answers developer queries using Retrieval-Augmented Generation.</p>
+          <ul>
+            <li>Source-code parsing, chunking, and embedding generation with Sentence Transformers</li>
+            <li>Semantic search over codebases via ChromaDB</li>
+            <li>REST APIs (FastAPI) for repo upload, indexing, folder-tree extraction &amp; explanation</li>
+          </ul>
+          <a href="#" class="card-link" style="margin-top: 24px;">View Repository</a>
+        </div>
+        <div class="bento-visual">
+          <img src="codemind_visual.png" alt="CodeMind AI Graphic" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- Standard Bento Boxes upgraded to Large -->
+      <div class="bento-card bento-large">
+        <div class="bento-content">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">Data Analytics</span>
+          </div>
+          <h2>Student Engagement Analytics</h2>
+          <p>A system to analyze and track student engagement patterns in online learning platforms using machine learning.</p>
+          <ul>
+            <li>Data visualization dashboards for actionable insights</li>
+            <li>ML models predicting performance and flagging at-risk students</li>
+          </ul>
+          <a href="https://oseas-project.onrender.com" target="_blank" rel="noopener" class="card-link" style="margin-top: 24px;">View Deployed Project</a>
+        </div>
+        <div class="bento-visual">
+          <img src="analytics_visual.png" alt="Data Analytics Graphic" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <div class="bento-card bento-large">
+        <div class="bento-content">
+          <div class="card-tag-row">
+            <span class="tag">Python</span><span class="tag">Deep Learning</span>
+          </div>
+          <h2>AI Citizen Signal Engine</h2>
+          <p>An AI-powered system to process and classify citizen feedback signals for civic platforms.</p>
+          <ul>
+            <li>NLP pipeline extracting insights from unstructured text</li>
+            <li>API integrations connecting the engine to existing civic platforms</li>
+          </ul>
+          <a href="https://aicitizensignalengine.streamlit.app/" target="_blank" rel="noopener" class="card-link" style="margin-top: 24px;">View Deployed Project</a>
+        </div>
+        <div class="bento-visual">
+          <img src="signals_visual.png" alt="AI Signals Graphic" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 THILAKESH S. Built from scratch.</p>
+    <div class="foot-links">
+      <a href="https://github.com/Thilakesh007" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/thilakesh007" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<div class="statusbar">
+  <div class="statusbar-inner">
+    <div class="statusbar-left">
+      <span><span class="pulse-dot"></span> Available for opportunities</span>
+      <span class="sep">|</span>
+      <span>Madurai, IN</span>
+      <span class="sep">|</span>
+      <span data-clock>--:-- IST</span>
+    </div>
+    <div class="statusbar-right">
+      <a href="mailto:thilakeshs007@gmail.com">thilakeshs007@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="tel:+919342902263">+91 9342902263</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
